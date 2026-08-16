@@ -1,0 +1,260 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IA na Prática | Aprenda a Ganhar Dinheiro com IA</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="logo">IA<span>+</span></div>
+
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#beneficios">Benefícios</a>
+            <a href="#conteudo">Conteúdo</a>
+        </nav>
+
+        <a href="#comprar" class="btn-header">QUERO O E-BOOK</a>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <span class="tag">🚀 GUIA COMPLETO DE INTELIGÊNCIA ARTIFICIAL</span>
+
+            <h1>
+                Descubra como usar a
+                <strong>Inteligência Artificial</strong>
+                para criar novas oportunidades.
+            </h1>
+
+            <p>
+                Aprenda de forma simples e prática como utilizar ferramentas
+                de IA para criar conteúdo, aumentar sua produtividade e
+                descobrir maneiras de gerar renda pela internet.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#comprar" class="btn-primary">
+                    QUERO COMEÇAR AGORA →
+                </a>
+
+                <a href="#sobre" class="btn-secondary">
+                    SABER MAIS
+                </a>
+            </div>
+
+            <div class="security">
+                🔒 Compra segura &nbsp; • &nbsp; ⚡ Acesso rápido
+            </div>
+
+        </div>
+
+
+        <div class="hero-book">
+
+            <div class="book">
+
+                <div class="book-top">
+                    INTELIGÊNCIA
+                </div>
+
+                <div class="book-title">
+                    IA<br>
+                    <span>NA PRÁTICA</span>
+                </div>
+
+                <div class="book-icon">
+                    🤖
+                </div>
+
+                <div class="book-bottom">
+                    GUIA PARA INICIANTES
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section">
+
+        <div class="section-title">
+            <span>POR QUE ESTE E-BOOK?</span>
+
+            <h2>
+                A IA está mudando tudo.
+                <strong>Aprenda a usar isso a seu favor.</strong>
+            </h2>
+
+            <p>
+                Você não precisa ser programador ou especialista em tecnologia.
+                O objetivo deste guia é mostrar, de maneira simples, como
+                começar a utilizar a inteligência artificial no dia a dia.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- BENEFÍCIOS -->
+    <section id="beneficios" class="benefits">
+
+        <div class="section-title">
+            <span>O QUE VOCÊ VAI APRENDER</span>
+
+            <h2>
+                Ferramentas e estratégias
+                <strong>para começar</strong>
+            </h2>
+        </div>
+
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="card-icon">🤖</div>
+                <h3>Ferramentas de IA</h3>
+                <p>
+                    Descubra ferramentas de inteligência artificial
+                    que podem facilitar seu trabalho e seus projetos.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <div class="card-icon">💰</div>
+                <h3>Gerar Renda</h3>
+                <p>
+                    Conheça possibilidades de utilizar IA para criar
+                    produtos, serviços e novas fontes de renda.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <div class="card-icon">📱</div>
+                <h3>Criar Conteúdo</h3>
+                <p>
+                    Use IA para encontrar ideias e produzir conteúdos
+                    para redes sociais.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h3>Mais Produtividade</h3>
+                <p>
+                    Aprenda a utilizar a IA para economizar tempo
+                    e realizar tarefas com mais eficiência.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTEÚDO -->
+    <section id="conteudo" class="content-section">
+
+        <div class="content-image">
+            <div class="glow">
+                🤖
+            </div>
+        </div>
+
+
+        <div class="content-text">
+
+            <span>CONTEÚDO DO E-BOOK</span>
+
+            <h2>
+                Tudo explicado de forma
+                <strong>simples e prática.</strong>
+            </h2>
+
+            <ul>
+                <li>✓ Introdução à Inteligência Artificial</li>
+                <li>✓ Como utilizar o ChatGPT</li>
+                <li>✓ Ferramentas de IA para criação de conteúdo</li>
+                <li>✓ Ideias para ganhar dinheiro com IA</li>
+                <li>✓ Como criar produtos digitais</li>
+                <li>✓ Estratégias para começar do zero</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- OFERTA -->
+    <section id="comprar" class="offer">
+
+        <div class="offer-box">
+
+            <span class="offer-tag">🔥 OFERTA ESPECIAL</span>
+
+            <h2>
+                Comece hoje a explorar
+                <strong>o poder da IA.</strong>
+            </h2>
+
+            <p>
+                Tenha acesso ao nosso guia completo e comece
+                a aprender como utilizar a inteligência artificial
+                a seu favor.
+            </p>
+
+            <div class="price">
+                <small>POR APENAS</small>
+                <strong>R$ 19,90</strong>
+            </div>
+
+            <a href="SEU-LINK-KIWIFY" class="buy-button">
+                QUERO MEU E-BOOK 🚀
+            </a>
+
+            <div class="guarantee">
+                🔒 Pagamento seguro pela Kiwify
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <div class="logo">IA<span>+</span></div>
+
+        <p>
+            © 2026 IA na Prática. Todos os direitos reservados.
+        </p>
+
+        <p class="footer-small">
+            Este produto não garante resultados financeiros.
+            Os resultados podem variar de acordo com cada pessoa.
+        </p>
+
+    </footer>
+
+</body>
+</html>
+```
